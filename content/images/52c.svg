@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 298 179" width="298" height="179"
+     font-family="monospace" font-size="11">
+  <g transform="translate(3,8)">
+
+    <!-- ══ HEADER ROW 1 ══ -->
+    <rect x="0"   y="0" width="40"  height="38" fill="#dce3ec" stroke="#999" stroke-width="1"/>
+    <text x="20"  y="19" text-anchor="middle" dominant-baseline="middle">שורה</text>
+    <rect x="40"  y="0" width="72"  height="38" fill="#dce3ec" stroke="#999" stroke-width="1"/>
+    <text x="76"  y="19" text-anchor="middle" dominant-baseline="middle">Tag</text>
+    <rect x="112" y="0" width="176" height="22" fill="#dce3ec" stroke="#999" stroke-width="1"/>
+    <text x="200" y="11" text-anchor="middle" dominant-baseline="middle">Block Data</text>
+
+    <!-- ══ HEADER ROW 2 ══ -->
+    <rect x="112" y="22" width="22" height="16" fill="#eef1f8" stroke="#aaa" stroke-width="1"/><text x="123" y="30" text-anchor="middle" dominant-baseline="middle">0</text>
+    <rect x="134" y="22" width="22" height="16" fill="#eef1f8" stroke="#aaa" stroke-width="1"/><text x="145" y="30" text-anchor="middle" dominant-baseline="middle">1</text>
+    <rect x="156" y="22" width="22" height="16" fill="#eef1f8" stroke="#aaa" stroke-width="1"/><text x="167" y="30" text-anchor="middle" dominant-baseline="middle">2</text>
+    <rect x="178" y="22" width="22" height="16" fill="#eef1f8" stroke="#aaa" stroke-width="1"/><text x="189" y="30" text-anchor="middle" dominant-baseline="middle">3</text>
+    <rect x="200" y="22" width="22" height="16" fill="#eef1f8" stroke="#aaa" stroke-width="1"/><text x="211" y="30" text-anchor="middle" dominant-baseline="middle">4</text>
+    <rect x="222" y="22" width="22" height="16" fill="#eef1f8" stroke="#aaa" stroke-width="1"/><text x="233" y="30" text-anchor="middle" dominant-baseline="middle">5</text>
+    <rect x="244" y="22" width="22" height="16" fill="#eef1f8" stroke="#aaa" stroke-width="1"/><text x="255" y="30" text-anchor="middle" dominant-baseline="middle">6</text>
+    <rect x="266" y="22" width="22" height="16" fill="#eef1f8" stroke="#aaa" stroke-width="1"/><text x="277" y="30" text-anchor="middle" dominant-baseline="middle">7</text>
+
+    <!-- ══ ROW 0 — empty ══ -->
+    <rect x="0" y="38" width="40" height="16" fill="#f0f0f0" stroke="#bbb" stroke-width="1"/><text x="20" y="46" text-anchor="middle" dominant-baseline="middle" font-weight="bold">0</text>
+    <rect x="40" y="38" width="72" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="76" y="46" text-anchor="middle" dominant-baseline="middle" fill="#bbb">—</text>
+    <rect x="112" y="38" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="123" y="46" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="134" y="38" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="145" y="46" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="156" y="38" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="167" y="46" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="178" y="38" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="189" y="46" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="200" y="38" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="211" y="46" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="222" y="38" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="233" y="46" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="244" y="38" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="255" y="46" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="266" y="38" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="277" y="46" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+
+    <!-- ══ ROW 1 — empty ══ -->
+    <rect x="0" y="54" width="40" height="16" fill="#f0f0f0" stroke="#bbb" stroke-width="1"/><text x="20" y="62" text-anchor="middle" dominant-baseline="middle" font-weight="bold">1</text>
+    <rect x="40" y="54" width="72" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="76" y="62" text-anchor="middle" dominant-baseline="middle" fill="#bbb">—</text>
+    <rect x="112" y="54" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="123" y="62" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="134" y="54" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="145" y="62" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="156" y="54" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="167" y="62" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="178" y="54" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="189" y="62" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="200" y="54" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="211" y="62" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="222" y="54" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="233" y="62" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="244" y="54" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="255" y="62" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="266" y="54" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="277" y="62" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+
+    <!-- ══ ROW 2 — empty ══ -->
+    <rect x="0" y="70" width="40" height="16" fill="#f0f0f0" stroke="#bbb" stroke-width="1"/><text x="20" y="78" text-anchor="middle" dominant-baseline="middle" font-weight="bold">2</text>
+    <rect x="40" y="70" width="72" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="76" y="78" text-anchor="middle" dominant-baseline="middle" fill="#bbb">—</text>
+    <rect x="112" y="70" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="123" y="78" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="134" y="70" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="145" y="78" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="156" y="70" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="167" y="78" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="178" y="70" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="189" y="78" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="200" y="70" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="211" y="78" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="222" y="70" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="233" y="78" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="244" y="70" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="255" y="78" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="266" y="70" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="277" y="78" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+
+    <!-- ══ ROW 3 — data, byte4 yellow ══ -->
+    <rect x="0" y="86" width="40" height="16" fill="#f0f0f0" stroke="#bbb" stroke-width="1"/><text x="20" y="94" text-anchor="middle" dominant-baseline="middle" font-weight="bold">3</text>
+    <rect x="40" y="86" width="72" height="16" fill="white" stroke="#ccc" stroke-width="1"/><text x="76" y="94" text-anchor="middle" dominant-baseline="middle" font-weight="bold">0x0000005</text>
+    <rect x="112" y="86" width="22" height="16" fill="white" stroke="#ccc" stroke-width="1"/><text x="123" y="94" text-anchor="middle" dominant-baseline="middle">6B</text>
+    <rect x="134" y="86" width="22" height="16" fill="white" stroke="#ccc" stroke-width="1"/><text x="145" y="94" text-anchor="middle" dominant-baseline="middle">30</text>
+    <rect x="156" y="86" width="22" height="16" fill="white" stroke="#ccc" stroke-width="1"/><text x="167" y="94" text-anchor="middle" dominant-baseline="middle">C4</text>
+    <rect x="178" y="86" width="22" height="16" fill="white" stroke="#ccc" stroke-width="1"/><text x="189" y="94" text-anchor="middle" dominant-baseline="middle">8D</text>
+    <!-- byte 4 — yellow -->
+    <rect x="200" y="86" width="22" height="16" fill="#ffe066" stroke="#ccc" stroke-width="1"/><text x="211" y="94" text-anchor="middle" dominant-baseline="middle" font-weight="bold">1F</text>
+    <rect x="222" y="86" width="22" height="16" fill="white" stroke="#ccc" stroke-width="1"/><text x="233" y="94" text-anchor="middle" dominant-baseline="middle">75</text>
+    <rect x="244" y="86" width="22" height="16" fill="white" stroke="#ccc" stroke-width="1"/><text x="255" y="94" text-anchor="middle" dominant-baseline="middle">E8</text>
+    <rect x="266" y="86" width="22" height="16" fill="white" stroke="#ccc" stroke-width="1"/><text x="277" y="94" text-anchor="middle" dominant-baseline="middle">A2</text>
+
+    <!-- ══ ROW 4 — empty ══ -->
+    <rect x="0" y="102" width="40" height="16" fill="#f0f0f0" stroke="#bbb" stroke-width="1"/><text x="20" y="110" text-anchor="middle" dominant-baseline="middle" font-weight="bold">4</text>
+    <rect x="40" y="102" width="72" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="76" y="110" text-anchor="middle" dominant-baseline="middle" fill="#bbb">—</text>
+    <rect x="112" y="102" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="123" y="110" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="134" y="102" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="145" y="110" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="156" y="102" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="167" y="110" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="178" y="102" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="189" y="110" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="200" y="102" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="211" y="110" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="222" y="102" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="233" y="110" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="244" y="102" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="255" y="110" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="266" y="102" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="277" y="110" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+
+    <!-- ══ ROW 5 — data, no highlights ══ -->
+    <rect x="0" y="118" width="40" height="16" fill="#f0f0f0" stroke="#bbb" stroke-width="1"/><text x="20" y="126" text-anchor="middle" dominant-baseline="middle" font-weight="bold">5</text>
+    <rect x="40" y="118" width="72" height="16" fill="white" stroke="#ccc" stroke-width="1"/><text x="76" y="126" text-anchor="middle" dominant-baseline="middle" font-weight="bold">0x0000003</text>
+    <rect x="112" y="118" width="22" height="16" fill="white" stroke="#ccc" stroke-width="1"/><text x="123" y="126" text-anchor="middle" dominant-baseline="middle">A3</text>
+    <rect x="134" y="118" width="22" height="16" fill="white" stroke="#ccc" stroke-width="1"/><text x="145" y="126" text-anchor="middle" dominant-baseline="middle">F7</text>
+    <rect x="156" y="118" width="22" height="16" fill="white" stroke="#ccc" stroke-width="1"/><text x="167" y="126" text-anchor="middle" dominant-baseline="middle">2C</text>
+    <rect x="178" y="118" width="22" height="16" fill="white" stroke="#ccc" stroke-width="1"/><text x="189" y="126" text-anchor="middle" dominant-baseline="middle">81</text>
+    <rect x="200" y="118" width="22" height="16" fill="white" stroke="#ccc" stroke-width="1"/><text x="211" y="126" text-anchor="middle" dominant-baseline="middle">5E</text>
+    <rect x="222" y="118" width="22" height="16" fill="white" stroke="#ccc" stroke-width="1"/><text x="233" y="126" text-anchor="middle" dominant-baseline="middle">09</text>
+    <rect x="244" y="118" width="22" height="16" fill="white" stroke="#ccc" stroke-width="1"/><text x="255" y="126" text-anchor="middle" dominant-baseline="middle">D2</text>
+    <rect x="266" y="118" width="22" height="16" fill="white" stroke="#ccc" stroke-width="1"/><text x="277" y="126" text-anchor="middle" dominant-baseline="middle">4B</text>
+
+    <!-- ══ ROW 6 — empty ══ -->
+    <rect x="0" y="134" width="40" height="16" fill="#f0f0f0" stroke="#bbb" stroke-width="1"/><text x="20" y="142" text-anchor="middle" dominant-baseline="middle" font-weight="bold">6</text>
+    <rect x="40" y="134" width="72" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="76" y="142" text-anchor="middle" dominant-baseline="middle" fill="#bbb">—</text>
+    <rect x="112" y="134" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="123" y="142" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="134" y="134" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="145" y="142" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="156" y="134" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="167" y="142" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="178" y="134" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="189" y="142" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="200" y="134" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="211" y="142" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="222" y="134" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="233" y="142" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="244" y="134" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="255" y="142" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="266" y="134" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="277" y="142" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+
+    <!-- ══ ROW 7 — empty ══ -->
+    <rect x="0" y="150" width="40" height="16" fill="#f0f0f0" stroke="#bbb" stroke-width="1"/><text x="20" y="158" text-anchor="middle" dominant-baseline="middle" font-weight="bold">7</text>
+    <rect x="40" y="150" width="72" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="76" y="158" text-anchor="middle" dominant-baseline="middle" fill="#bbb">—</text>
+    <rect x="112" y="150" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="123" y="158" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="134" y="150" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="145" y="158" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="156" y="150" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="167" y="158" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="178" y="150" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="189" y="158" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="200" y="150" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="211" y="158" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="222" y="150" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="233" y="158" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="244" y="150" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="255" y="158" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+    <rect x="266" y="150" width="22" height="16" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/><text x="277" y="158" text-anchor="middle" dominant-baseline="middle" fill="#ccc">—</text>
+
+  </g>
+</svg>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 868.9 270">
+  <!-- Generator: Adobe Illustrator 30.1.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 136)  -->
+  <defs>
+    <style>
+      .st0 {
+        stroke: #555;
+      }
+
+      .st0, .st1, .st2, .st3, .st4, .st5, .st6 {
+        stroke-width: 1.5px;
+      }
+
+      .st0, .st2, .st3, .st4, .st5 {
+        fill: none;
+        stroke-linecap: round;
+      }
+
+      .st7 {
+        fill: #888;
+        font-family: ArialMT, Arial;
+        font-size: 11px;
+      }
+
+      .st7, .st8, .st9 {
+        isolation: isolate;
+      }
+
+      .st1 {
+        stroke: #999;
+      }
+
+      .st1, .st6 {
+        fill: #fff;
+      }
+
+      .st2 {
+        stroke: #777;
+      }
+
+      .st9 {
+        fill: #333;
+        font-family: Arial-BoldMT, Arial;
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      .st3, .st6 {
+        stroke: #444;
+      }
+
+      .st4 {
+        stroke: #888;
+      }
+
+      .st5 {
+        stroke: #666;
+      }
+    </style>
+  </defs>
+  <line class="st0" x1="177.3" y1="83.7" x2="252.3" y2="83.7"/>
+  <line class="st2" x1="177.3" y1="123.7" x2="252.3" y2="123.7"/>
+  <line class="st5" x1="177.3" y1="173.7" x2="252.3" y2="173.7"/>
+  <rect class="st1" x="297.3" y="44.7" width="325" height="180.6"/>
+  <line class="st0" x1="252.3" y1="83.7" x2="342.3" y2="83.7"/>
+  <line class="st2" x1="252.3" y1="123.7" x2="342.3" y2="123.7"/>
+  <line class="st5" x1="252.3" y1="173.7" x2="492.3" y2="173.7"/>
+  <path class="st6" d="M342.3,60.7h35c23.7,0,43,19.3,43,43s-19.3,43-43,43h-35V60.7Z"/>
+  <g class="st8">
+    <text class="st7" transform="translate(361.6 103.7)"><tspan x="0" y="0">AND</tspan></text>
+  </g>
+  <line class="st4" x1="420.3" y1="103.7" x2="492.3" y2="103.7"/>
+  <path class="st6" d="M479.3,63.7c22.7,50,22.7,100,0,150,53.3,0,92-25,116-75-24-50-62.7-75-116-75Z"/>
+  <g class="st8">
+    <text class="st7" transform="translate(534 138.7)"><tspan x="0" y="0">OR</tspan></text>
+  </g>
+  <line class="st3" x1="595.3" y1="138.7" x2="622.3" y2="138.7"/>
+  <line class="st3" x1="622.3" y1="138.7" x2="717.3" y2="138.7"/>
+  <g class="st8">
+    <text class="st9" transform="translate(159.2 83.7)"><tspan x="0" y="0">A</tspan></text>
+  </g>
+  <g class="st8">
+    <text class="st9" transform="translate(159.2 123.7)"><tspan x="0" y="0">B</tspan></text>
+  </g>
+  <g class="st8">
+    <text class="st9" transform="translate(159.2 173.7)"><tspan x="0" y="0">C</tspan></text>
+  </g>
+  <g class="st8">
+    <text class="st9" transform="translate(725.3 138.7)"><tspan x="0" y="0">F</tspan></text>
+  </g>
+</svg>

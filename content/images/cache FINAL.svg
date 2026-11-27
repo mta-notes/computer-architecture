@@ -1,0 +1,180 @@
+<svg width="262" height="198" viewBox="0 0 262 198" xmlns="http://www.w3.org/2000/svg"
+     font-family="'Courier New', Courier, monospace" font-size="9">
+  <defs>
+    <linearGradient id="fg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="white" stop-opacity="0"/>
+      <stop offset="100%" stop-color="white" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="262" height="198" fill="white"/>
+
+  <!-- HEADER BACKGROUNDS (merged, rowspan=2 equivalent) -->
+  <rect x="0"   y="0" width="20" height="30" fill="#dce3ec"/>
+  <rect x="20"  y="0" width="20" height="30" fill="#dce3ec"/>
+  <rect x="40"  y="0" width="15" height="30" fill="#dce3ec"/>
+  <rect x="55"  y="0" width="15" height="30" fill="#dce3ec"/>
+  <rect x="70"  y="0" width="56" height="30" fill="#dce3ec"/>
+  <rect x="126" y="0"  width="136" height="18" fill="#dce3ec"/>
+  <rect x="126" y="18" width="136" height="12" fill="#eef1f8"/>
+
+  <!-- SET 0 DATA BACKGROUNDS -->
+  <rect x="0"  y="30" width="20"  height="112" fill="#e0e0e0"/>
+  <rect x="20" y="30" width="242" height="14"  fill="white"/>
+  <rect x="20" y="44" width="242" height="14"  fill="white"/>
+  <rect x="20" y="58"  width="242" height="14" fill="#f5f5f5"/>
+  <rect x="20" y="72"  width="242" height="14" fill="#f5f5f5"/>
+  <rect x="20" y="86"  width="242" height="14" fill="#f5f5f5"/>
+  <rect x="20" y="100" width="242" height="14" fill="#f5f5f5"/>
+  <rect x="20" y="114" width="242" height="14" fill="#f5f5f5"/>
+  <rect x="20" y="128" width="242" height="14" fill="#f5f5f5"/>
+
+  <!-- SET 1 DATA BACKGROUNDS -->
+  <rect x="0"  y="142" width="20"  height="56" fill="#e0e0e0"/>
+  <rect x="20" y="142" width="242" height="14" fill="#f5f5f5"/>
+  <rect x="20" y="156" width="242" height="14" fill="#f5f5f5"/>
+  <rect x="20" y="170" width="242" height="14" fill="#f5f5f5"/>
+  <rect x="20" y="184" width="242" height="14" fill="#f5f5f5"/>
+
+  <!-- GRID LINES -->
+  <g stroke="#ccc" stroke-width="0.5">
+    <line x1="126" y1="18" x2="262" y2="18"/>
+    <line x1="0" y1="44"  x2="262" y2="44"/>
+    <line x1="0" y1="58"  x2="262" y2="58"/>
+    <line x1="0" y1="72"  x2="262" y2="72"/>
+    <line x1="0" y1="86"  x2="262" y2="86"/>
+    <line x1="0" y1="100" x2="262" y2="100"/>
+    <line x1="0" y1="114" x2="262" y2="114"/>
+    <line x1="0" y1="128" x2="262" y2="128"/>
+    <line x1="0" y1="156" x2="262" y2="156"/>
+    <line x1="0" y1="170" x2="262" y2="170"/>
+    <line x1="0" y1="184" x2="262" y2="184"/>
+    <line x1="20"  y1="0" x2="20"  y2="198"/>
+    <line x1="40"  y1="0" x2="40"  y2="198"/>
+    <line x1="55"  y1="0" x2="55"  y2="198"/>
+    <line x1="70"  y1="0" x2="70"  y2="198"/>
+    <line x1="126" y1="0" x2="126" y2="198"/>
+  </g>
+  <line x1="0" y1="30"  x2="262" y2="30"  stroke="#888" stroke-width="1"/>
+  <line x1="0" y1="142" x2="262" y2="142" stroke="#888" stroke-width="1"/>
+  <line x1="0"   y1="0" x2="262" y2="0"   stroke="#888" stroke-width="1"/>
+  <line x1="0"   y1="0" x2="0"   y2="198" stroke="#888" stroke-width="1"/>
+  <line x1="262" y1="0" x2="262" y2="198" stroke="#888" stroke-width="1"/>
+
+  <!-- HEADER TEXT -->
+  <text x="10"   y="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#333">סט</text>
+  <text x="30"   y="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#333">Way</text>
+  <text x="47.5" y="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#333">V</text>
+  <text x="62.5" y="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#333">D</text>
+  <text x="98"   y="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#333">Tag</text>
+  <text x="194"  y="9"  text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#333">Block Data</text>
+  <text x="134.5" y="24" text-anchor="middle" dominant-baseline="central" fill="#555">B0</text>
+  <text x="151.5" y="24" text-anchor="middle" dominant-baseline="central" fill="#555">B1</text>
+  <text x="168.5" y="24" text-anchor="middle" dominant-baseline="central" fill="#555">B2</text>
+  <text x="185.5" y="24" text-anchor="middle" dominant-baseline="central" fill="#555">B3</text>
+  <text x="202.5" y="24" text-anchor="middle" dominant-baseline="central" fill="#555">B4</text>
+  <text x="219.5" y="24" text-anchor="middle" dominant-baseline="central" fill="#555">B5</text>
+  <text x="236.5" y="24" text-anchor="middle" dominant-baseline="central" fill="#555">B6</text>
+  <text x="253.5" y="24" text-anchor="middle" dominant-baseline="central" fill="#555">B7</text>
+
+  <!-- SET LABELS -->
+  <text x="10" y="86"  text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#444">0</text>
+  <text x="10" y="170" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#444">1</text>
+
+  <!-- SET 0, WAY 0: V=1, D=1 -->
+  <text x="30"    y="37" text-anchor="middle" dominant-baseline="central" fill="#555">0</text>
+  <text x="47.5"  y="37" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a8c1a">1</text>
+  <text x="62.5"  y="37" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a8c1a">1</text>
+  <text x="98"    y="37" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#333">0x3A7F102</text>
+  <text x="134.5" y="37" text-anchor="middle" dominant-baseline="central" fill="#333">E3</text>
+  <text x="151.5" y="37" text-anchor="middle" dominant-baseline="central" fill="#333">0A</text>
+  <text x="168.5" y="37" text-anchor="middle" dominant-baseline="central" fill="#333">77</text>
+  <text x="185.5" y="37" text-anchor="middle" dominant-baseline="central" fill="#333">B4</text>
+  <text x="202.5" y="37" text-anchor="middle" dominant-baseline="central" fill="#333">2F</text>
+  <text x="219.5" y="37" text-anchor="middle" dominant-baseline="central" fill="#333">C8</text>
+  <text x="236.5" y="37" text-anchor="middle" dominant-baseline="central" fill="#333">51</text>
+  <text x="253.5" y="37" text-anchor="middle" dominant-baseline="central" fill="#333">9D</text>
+
+  <!-- SET 0, WAY 1: V=1, D=0 -->
+  <text x="30"    y="51" text-anchor="middle" dominant-baseline="central" fill="#555">1</text>
+  <text x="47.5"  y="51" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a8c1a">1</text>
+  <text x="62.5"  y="51" text-anchor="middle" dominant-baseline="central" fill="#ccc">0</text>
+  <text x="98"    y="51" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#333">0x1C84E39</text>
+  <text x="134.5" y="51" text-anchor="middle" dominant-baseline="central" fill="#333">A1</text>
+  <text x="151.5" y="51" text-anchor="middle" dominant-baseline="central" fill="#333">5F</text>
+  <text x="168.5" y="51" text-anchor="middle" dominant-baseline="central" fill="#333">2C</text>
+  <text x="185.5" y="51" text-anchor="middle" dominant-baseline="central" fill="#333">8E</text>
+  <text x="202.5" y="51" text-anchor="middle" dominant-baseline="central" fill="#333">4B</text>
+  <text x="219.5" y="51" text-anchor="middle" dominant-baseline="central" fill="#333">D7</text>
+  <text x="236.5" y="51" text-anchor="middle" dominant-baseline="central" fill="#333">93</text>
+  <text x="253.5" y="51" text-anchor="middle" dominant-baseline="central" fill="#333">16</text>
+
+  <!-- SET 0, WAYS 2–7: invalid -->
+  <text x="30"    y="65" text-anchor="middle" dominant-baseline="central" fill="#bbb">2</text>
+  <text x="47.5"  y="65" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="62.5"  y="65" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="98"    y="65" text-anchor="middle" dominant-baseline="central" fill="#bbb">0x001F3A2</text>
+  <text x="134.5" y="65" text-anchor="middle" dominant-baseline="central" fill="#bbb">B7</text><text x="151.5" y="65" text-anchor="middle" dominant-baseline="central" fill="#bbb">4C</text><text x="168.5" y="65" text-anchor="middle" dominant-baseline="central" fill="#bbb">29</text><text x="185.5" y="65" text-anchor="middle" dominant-baseline="central" fill="#bbb">E0</text><text x="202.5" y="65" text-anchor="middle" dominant-baseline="central" fill="#bbb">83</text><text x="219.5" y="65" text-anchor="middle" dominant-baseline="central" fill="#bbb">1A</text><text x="236.5" y="65" text-anchor="middle" dominant-baseline="central" fill="#bbb">56</text><text x="253.5" y="65" text-anchor="middle" dominant-baseline="central" fill="#bbb">CF</text>
+
+  <text x="30"    y="79" text-anchor="middle" dominant-baseline="central" fill="#bbb">3</text>
+  <text x="47.5"  y="79" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="62.5"  y="79" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="98"    y="79" text-anchor="middle" dominant-baseline="central" fill="#bbb">0x00A8B4D</text>
+  <text x="134.5" y="79" text-anchor="middle" dominant-baseline="central" fill="#bbb">3D</text><text x="151.5" y="79" text-anchor="middle" dominant-baseline="central" fill="#bbb">91</text><text x="168.5" y="79" text-anchor="middle" dominant-baseline="central" fill="#bbb">6E</text><text x="185.5" y="79" text-anchor="middle" dominant-baseline="central" fill="#bbb">C5</text><text x="202.5" y="79" text-anchor="middle" dominant-baseline="central" fill="#bbb">47</text><text x="219.5" y="79" text-anchor="middle" dominant-baseline="central" fill="#bbb">BA</text><text x="236.5" y="79" text-anchor="middle" dominant-baseline="central" fill="#bbb">08</text><text x="253.5" y="79" text-anchor="middle" dominant-baseline="central" fill="#bbb">F2</text>
+
+  <text x="30"    y="93" text-anchor="middle" dominant-baseline="central" fill="#bbb">4</text>
+  <text x="47.5"  y="93" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="62.5"  y="93" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="98"    y="93" text-anchor="middle" dominant-baseline="central" fill="#bbb">0x0073C91</text>
+  <text x="134.5" y="93" text-anchor="middle" dominant-baseline="central" fill="#bbb">72</text><text x="151.5" y="93" text-anchor="middle" dominant-baseline="central" fill="#bbb">DE</text><text x="168.5" y="93" text-anchor="middle" dominant-baseline="central" fill="#bbb">43</text><text x="185.5" y="93" text-anchor="middle" dominant-baseline="central" fill="#bbb">98</text><text x="202.5" y="93" text-anchor="middle" dominant-baseline="central" fill="#bbb">BC</text><text x="219.5" y="93" text-anchor="middle" dominant-baseline="central" fill="#bbb">15</text><text x="236.5" y="93" text-anchor="middle" dominant-baseline="central" fill="#bbb">61</text><text x="253.5" y="93" text-anchor="middle" dominant-baseline="central" fill="#bbb">07</text>
+
+  <text x="30"    y="107" text-anchor="middle" dominant-baseline="central" fill="#bbb">5</text>
+  <text x="47.5"  y="107" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="62.5"  y="107" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="98"    y="107" text-anchor="middle" dominant-baseline="central" fill="#bbb">0x00D2167</text>
+  <text x="134.5" y="107" text-anchor="middle" dominant-baseline="central" fill="#bbb">A9</text><text x="151.5" y="107" text-anchor="middle" dominant-baseline="central" fill="#bbb">35</text><text x="168.5" y="107" text-anchor="middle" dominant-baseline="central" fill="#bbb">F8</text><text x="185.5" y="107" text-anchor="middle" dominant-baseline="central" fill="#bbb">2C</text><text x="202.5" y="107" text-anchor="middle" dominant-baseline="central" fill="#bbb">6D</text><text x="219.5" y="107" text-anchor="middle" dominant-baseline="central" fill="#bbb">04</text><text x="236.5" y="107" text-anchor="middle" dominant-baseline="central" fill="#bbb">97</text><text x="253.5" y="107" text-anchor="middle" dominant-baseline="central" fill="#bbb">50</text>
+
+  <text x="30"    y="121" text-anchor="middle" dominant-baseline="central" fill="#bbb">6</text>
+  <text x="47.5"  y="121" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="62.5"  y="121" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="98"    y="121" text-anchor="middle" dominant-baseline="central" fill="#bbb">0x003E58A</text>
+  <text x="134.5" y="121" text-anchor="middle" dominant-baseline="central" fill="#bbb">5E</text><text x="151.5" y="121" text-anchor="middle" dominant-baseline="central" fill="#bbb">C1</text><text x="168.5" y="121" text-anchor="middle" dominant-baseline="central" fill="#bbb">80</text><text x="185.5" y="121" text-anchor="middle" dominant-baseline="central" fill="#bbb">3F</text><text x="202.5" y="121" text-anchor="middle" dominant-baseline="central" fill="#bbb">76</text><text x="219.5" y="121" text-anchor="middle" dominant-baseline="central" fill="#bbb">B3</text><text x="236.5" y="121" text-anchor="middle" dominant-baseline="central" fill="#bbb">29</text><text x="253.5" y="121" text-anchor="middle" dominant-baseline="central" fill="#bbb">4A</text>
+
+  <text x="30"    y="135" text-anchor="middle" dominant-baseline="central" fill="#bbb">7</text>
+  <text x="47.5"  y="135" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="62.5"  y="135" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="98"    y="135" text-anchor="middle" dominant-baseline="central" fill="#bbb">0x00B9024</text>
+  <text x="134.5" y="135" text-anchor="middle" dominant-baseline="central" fill="#bbb">14</text><text x="151.5" y="135" text-anchor="middle" dominant-baseline="central" fill="#bbb">67</text><text x="168.5" y="135" text-anchor="middle" dominant-baseline="central" fill="#bbb">9C</text><text x="185.5" y="135" text-anchor="middle" dominant-baseline="central" fill="#bbb">D8</text><text x="202.5" y="135" text-anchor="middle" dominant-baseline="central" fill="#bbb">42</text><text x="219.5" y="135" text-anchor="middle" dominant-baseline="central" fill="#bbb">0F</text><text x="236.5" y="135" text-anchor="middle" dominant-baseline="central" fill="#bbb">E3</text><text x="253.5" y="135" text-anchor="middle" dominant-baseline="central" fill="#bbb">85</text>
+
+  <!-- SET 1, WAY 0: V=1, D=0 -->
+  <text x="30"    y="149" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="47.5"  y="149" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="62.5"  y="149" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="98"    y="149" text-anchor="middle" dominant-baseline="central" fill="#bbb">0x5D2B8F4</text>
+  <text x="134.5" y="149" text-anchor="middle" dominant-baseline="central" fill="#bbb">4A</text><text x="151.5" y="149" text-anchor="middle" dominant-baseline="central" fill="#bbb">2D</text><text x="168.5" y="149" text-anchor="middle" dominant-baseline="central" fill="#bbb">91</text><text x="185.5" y="149" text-anchor="middle" dominant-baseline="central" fill="#bbb">C0</text><text x="202.5" y="149" text-anchor="middle" dominant-baseline="central" fill="#bbb">7E</text><text x="219.5" y="149" text-anchor="middle" dominant-baseline="central" fill="#bbb">53</text><text x="236.5" y="149" text-anchor="middle" dominant-baseline="central" fill="#bbb">B1</text><text x="253.5" y="149" text-anchor="middle" dominant-baseline="central" fill="#bbb">38</text>
+
+  <!-- SET 1, WAY 1: V=0, invalid -->
+  <text x="30"    y="163" text-anchor="middle" dominant-baseline="central" fill="#bbb">1</text>
+  <text x="47.5"  y="163" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="62.5"  y="163" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="98"    y="163" text-anchor="middle" dominant-baseline="central" fill="#bbb">0x0B3F721</text>
+  <text x="134.5" y="163" text-anchor="middle" dominant-baseline="central" fill="#bbb">F2</text><text x="151.5" y="163" text-anchor="middle" dominant-baseline="central" fill="#bbb">3B</text><text x="168.5" y="163" text-anchor="middle" dominant-baseline="central" fill="#bbb">6C</text><text x="185.5" y="163" text-anchor="middle" dominant-baseline="central" fill="#bbb">A8</text><text x="202.5" y="163" text-anchor="middle" dominant-baseline="central" fill="#bbb">17</text><text x="219.5" y="163" text-anchor="middle" dominant-baseline="central" fill="#bbb">D5</text><text x="236.5" y="163" text-anchor="middle" dominant-baseline="central" fill="#bbb">09</text><text x="253.5" y="163" text-anchor="middle" dominant-baseline="central" fill="#bbb">4E</text>
+
+  <!-- SET 1, WAY 2: V=0, invalid -->
+  <text x="30"    y="177" text-anchor="middle" dominant-baseline="central" fill="#bbb">2</text>
+  <text x="47.5"  y="177" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="62.5"  y="177" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="98"    y="177" text-anchor="middle" dominant-baseline="central" fill="#bbb">0x6E091C5</text>
+  <text x="134.5" y="177" text-anchor="middle" dominant-baseline="central" fill="#bbb">88</text><text x="151.5" y="177" text-anchor="middle" dominant-baseline="central" fill="#bbb">C4</text><text x="168.5" y="177" text-anchor="middle" dominant-baseline="central" fill="#bbb">3F</text><text x="185.5" y="177" text-anchor="middle" dominant-baseline="central" fill="#bbb">72</text><text x="202.5" y="177" text-anchor="middle" dominant-baseline="central" fill="#bbb">A9</text><text x="219.5" y="177" text-anchor="middle" dominant-baseline="central" fill="#bbb">15</text><text x="236.5" y="177" text-anchor="middle" dominant-baseline="central" fill="#bbb">E6</text><text x="253.5" y="177" text-anchor="middle" dominant-baseline="central" fill="#bbb">2B</text>
+
+  <!-- SET 1, WAY 3: invalid -->
+  <text x="30"    y="191" text-anchor="middle" dominant-baseline="central" fill="#bbb">3</text>
+  <text x="47.5"  y="191" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="62.5"  y="191" text-anchor="middle" dominant-baseline="central" fill="#bbb">0</text>
+  <text x="98"    y="191" text-anchor="middle" dominant-baseline="central" fill="#bbb">0x007A31C</text>
+  <text x="134.5" y="191" text-anchor="middle" dominant-baseline="central" fill="#bbb">31</text><text x="151.5" y="191" text-anchor="middle" dominant-baseline="central" fill="#bbb">9A</text><text x="168.5" y="191" text-anchor="middle" dominant-baseline="central" fill="#bbb">57</text><text x="185.5" y="191" text-anchor="middle" dominant-baseline="central" fill="#bbb">D0</text><text x="202.5" y="191" text-anchor="middle" dominant-baseline="central" fill="#bbb">4C</text><text x="219.5" y="191" text-anchor="middle" dominant-baseline="central" fill="#bbb">8F</text><text x="236.5" y="191" text-anchor="middle" dominant-baseline="central" fill="#bbb">E2</text><text x="253.5" y="191" text-anchor="middle" dominant-baseline="central" fill="#bbb">63</text>
+
+  <!-- GRADIENT FADE over Set 1 -->
+  <rect x="0" y="142" width="262" height="56" fill="url(#fg)"/>
+
+</svg>
