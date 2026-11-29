@@ -9,6 +9,9 @@ const site = await createSite({
   name: "מבנה המחשב",
   repository,
   baseUrl: "mta-notes.github.io/computer-architecture",
+  // מעבד, על ענבר.
+  icon: "cpu",
+  color: "#b45309",
 
   hero: {
     eyebrow: "סיכום הקורס, סמסטר א' 2026",
