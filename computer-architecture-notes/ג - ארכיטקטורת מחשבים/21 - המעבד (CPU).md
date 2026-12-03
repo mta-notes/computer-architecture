@@ -2,7 +2,6 @@
 publish: true
 url: 3-architecture/21-cpu
 description: "סביבת העבודה של המעבד, תקשורת בין המעבד ל־RAM"
-old_url: 3-architecture/04-cpu
 ---
 # חלק 21: המעבד (CPU)
 
