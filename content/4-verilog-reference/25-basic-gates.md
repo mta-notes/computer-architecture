@@ -1,7 +1,9 @@
 ---
 title: "בסיס"
-group: "נספח: פקודות ורילוג"
+group: "נספח — פקודות ורילוג"
+topic: 4
 description: "notGate, andGate, nandGate, orGate…"
+aliases: ["4-verilog-reference/01-basic-gates"]
 ---
 
 ## notGate

@@ -1,7 +1,9 @@
 ---
 title: "מקודדים"
-group: "נספח: פקודות ורילוג"
+group: "נספח — פקודות ורילוג"
+topic: 4
 description: "encoder"
+aliases: ["4-verilog-reference/03-encoders"]
 ---
 
 ## encoder 

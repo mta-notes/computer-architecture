@@ -1,7 +1,9 @@
 ---
 title: "קפיצות"
 group: "אסמבלי"
+topic: 2
 description: "ה־PC, תוויות, פקודות ה-Branch, פסאודו־פקודות…"
+aliases: ["2-assembly/04-branches"]
 ---
 
 ## 4.1 ה־PC

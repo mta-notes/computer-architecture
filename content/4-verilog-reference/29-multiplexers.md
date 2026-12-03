@@ -1,7 +1,9 @@
 ---
 title: "בוררים"
-group: "נספח: פקודות ורילוג"
+group: "נספח — פקודות ורילוג"
+topic: 4
 description: "mux, muxMulti"
+aliases: ["4-verilog-reference/05-multiplexers"]
 ---
 
 ## mux
@@ -23,7 +25,6 @@ module mux #(parameter SEL=1) (
 
 **פלט:**
 - `out`: היציאה של הרכיב (ביט אחד), המכילה את הערך שנבחר מהכניסה.
-
 
 ## muxMulti
 

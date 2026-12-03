@@ -1,7 +1,9 @@
 ---
 title: "מפצלים"
-group: "נספח: פקודות ורילוג"
+group: "נספח — פקודות ורילוג"
+topic: 4
 description: "demux, demuxMulti"
+aliases: ["4-verilog-reference/06-demultiplexers"]
 ---
 
 ## demux
@@ -23,8 +25,6 @@ module demux #(parameter SEL=1) (
 
 **פלט:**
 - `out`: וקטור יציאות ברוחב $2^{SEL}$, שבו רק היציאה שנבחרה מקבלת את ערך הכניסה ושאר היציאות מקבלות '0'.
-
-
 
 ## demuxMulti
 

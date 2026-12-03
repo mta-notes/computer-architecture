@@ -1,7 +1,9 @@
 ---
 title: "חשבון אריתמטי"
-group: "נספח: פקודות ורילוג"
+group: "נספח — פקודות ורילוג"
+topic: 4
 description: "fullAdder, binaryAdder, sum, comparator"
+aliases: ["4-verilog-reference/02-arithmetic"]
 ---
 
 ## fullAdder
@@ -23,7 +25,6 @@ module fullAdder(
 **פלטים:**
 - `f0`: ביט שמייצג את הסכום (Sum) של שלושת הביטים שבקלט. 
 - `f1`: ביט שמייצג את הנשא היוצא (Carry Out) מהחיבור של שלושתם.
-
 
 ## binaryAdder
 
@@ -51,7 +52,6 @@ module binaryAdder #(parameter WIDTH=1) (
 - `cOut`: נשא יוצא (Carry out) מחיבור הביט האחרון של שני המספרים.
 - `v`: דגל גלישה (Overflow), המציין אם התרחשה חריגה בחיבור מספרים עם סימן.
 
-
 ## sum
 
 ```Verilog
@@ -70,7 +70,6 @@ module sum #(parameter W=5,parameter N=5) (
 **פלט:**
 - `out`: וקטור ברוחב `W` המציג את סכום המספרים מ־1 ועד $N-1$.
 
-
 ## comparator
 
 ```Verilog
@@ -82,7 +81,6 @@ module comparator #(parameter N=1) (
 	input  [N-1:0] y
 );
 ```
-
 
 **פרמטר:**
 - `N`: קובע את מספר הביטים של המספרים המושווים (ערך ברירת המחדל הוא ביט אחד).

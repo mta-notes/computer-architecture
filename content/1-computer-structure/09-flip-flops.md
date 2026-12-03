@@ -1,6 +1,7 @@
 ---
 title: "רכיבי זיכרון (Flip-Flops)"
 group: "מבנה מחשבים"
+topic: 1
 description: "ממערכת קומבינטורית למערכת סדרתית, הרכיב D-Flipflop, בעיית המרוץ והפתרון: Master-Slave"
 ---
 

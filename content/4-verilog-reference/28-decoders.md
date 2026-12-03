@@ -1,7 +1,9 @@
 ---
 title: "מפענחים"
-group: "נספח: פקודות ורילוג"
+group: "נספח — פקודות ורילוג"
+topic: 4
 description: "decoder"
+aliases: ["4-verilog-reference/04-decoders"]
 ---
 
 ## decoder
