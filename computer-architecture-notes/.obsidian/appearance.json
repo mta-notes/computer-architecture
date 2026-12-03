@@ -1,0 +1,14 @@
+{
+  "enabledCssSnippets": [
+    "print-fix",
+    "basic-formatting",
+    "obsidian-formatting"
+  ],
+  "monospaceFontFamily": "Ploni ML v2 AAA",
+  "interfaceFontFamily": "Ploni ML v2 AAA",
+  "textFontFamily": "Ploni ML v2 AAA",
+  "baseFontSize": 16,
+  "translucency": false,
+  "theme": "system",
+  "showRibbon": true
+}

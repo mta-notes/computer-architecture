@@ -1,0 +1,264 @@
+{
+  "callouts": [
+    {
+      "aliases": [],
+      "builtIn": false,
+      "colorDark": "#44cf6e",
+      "colorLight": "#08b94e",
+      "defaultFolded": false,
+      "displayName": "א",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "check"
+      },
+      "id": "א",
+      "source": "fallback"
+    },
+    {
+      "aliases": [],
+      "builtIn": false,
+      "colorDark": "#44cf6e",
+      "colorLight": "#08b94e",
+      "defaultFolded": false,
+      "displayName": "ב",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "check"
+      },
+      "id": "ב",
+      "source": "fallback"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#44cf6e",
+      "colorLight": "#08b94e",
+      "customized": true,
+      "defaultFolded": false,
+      "displayName": "ג",
+      "foldable": false,
+      "icon": {
+        "type": "material",
+        "value": "60fps",
+        "style": "rounded",
+        "weight": 300
+      },
+      "id": "ג",
+      "paletteId": "green",
+      "source": "user"
+    }
+  ],
+  "iconSvgCache": [
+    {
+      "name": "60fps",
+      "pack": "material",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" height=\"24\" viewBox=\"0 -960 960 960\" width=\"24\"><path d=\"M325.39-217.69H194.61q-40.76 0-68.84-28.08-28.08-28.08-28.08-68.84v-330.78q0-40.76 28.08-68.84 28.08-28.08 68.84-28.08H340q17.69 0 30 12.31 12.31 12.31 12.31 30 0 17.69-12.31 30-12.31 12.31-30 12.31H194.61q-5.38 0-8.84 3.46t-3.46 8.84v103.08h143.08q40.76 0 68.84 28.08 28.08 28.08 28.08 68.84v130.78q0 40.76-28.08 68.84-28.08 28.08-68.84 28.08Zm-143.08-240v143.08q0 5.38 3.46 8.84t8.84 3.46h130.78q5.38 0 8.84-3.46t3.46-8.84v-130.78q0-5.38-3.46-8.84t-8.84-3.46H182.31Zm412.3 155.38h170.78q5.38 0 8.84-3.46t3.46-8.84v-330.78q0-5.38-3.46-8.84t-8.84-3.46H594.61q-5.38 0-8.84 3.46t-3.46 8.84v330.78q0 5.38 3.46 8.84t8.84 3.46Zm0 84.62q-40.76 0-68.84-28.08-28.08-28.08-28.08-68.84v-330.78q0-40.76 28.08-68.84 28.08-28.08 68.84-28.08h170.78q40.76 0 68.84 28.08 28.08 28.08 28.08 68.84v330.78q0 40.76-28.08 68.84-28.08 28.08-68.84 28.08H594.61Z\"/></svg>",
+      "variant": "rounded|300"
+    }
+  ],
+  "settings": {
+    "autocomplete": {
+      "enabled": true
+    },
+    "competitorImportBannerHandled": false,
+    "contextMenu": {
+      "enabled": true,
+      "items": {
+        "heading": [
+          {
+            "enabled": true,
+            "id": "cutSection"
+          },
+          {
+            "enabled": true,
+            "id": "copySection"
+          },
+          {
+            "enabled": true,
+            "id": "deleteSection"
+          },
+          {
+            "enabled": true,
+            "id": "edit"
+          },
+          {
+            "enabled": true,
+            "id": "openSettings"
+          }
+        ],
+        "inline": [
+          {
+            "enabled": true,
+            "id": "edit"
+          },
+          {
+            "enabled": true,
+            "id": "openSettings"
+          }
+        ],
+        "regular": [
+          {
+            "enabled": true,
+            "id": "copyMarkdown"
+          },
+          {
+            "enabled": true,
+            "id": "foldDefaults"
+          },
+          {
+            "enabled": true,
+            "id": "edit"
+          },
+          {
+            "enabled": true,
+            "id": "openSettings"
+          }
+        ]
+      }
+    },
+    "customCommands": [],
+    "customPalettes": [],
+    "disabledFixedCommands": [],
+    "fallbackCalloutId": "success",
+    "globalStyle": {
+      "alignContentWithTitle": false,
+      "borderRadius": 4,
+      "borderSides": {
+        "bottom": false,
+        "left": false,
+        "right": false,
+        "top": false
+      },
+      "borderWidth": 2.5,
+      "contentScale": 1,
+      "heading": {
+        "borderRadius": 4,
+        "borderSides": {
+          "bottom": false,
+          "left": false,
+          "right": false,
+          "top": false
+        },
+        "borderWidth": 1.5,
+        "marginTop": 0.5,
+        "paddingBottom": 0.25,
+        "paddingTop": 0.25
+      },
+      "inline": {
+        "borderRadius": 16,
+        "borderSides": {
+          "bottom": false,
+          "left": false,
+          "right": false,
+          "top": false
+        },
+        "borderWidth": 1.5,
+        "fontScale": 1
+      },
+      "titleScale": 1
+    },
+    "headingCallouts": {
+      "enabled": true,
+      "refCleanTitles": true,
+      "refShowIcon": true,
+      "showFoldArrow": true
+    },
+    "iconLibraries": {
+      "hidden": [],
+      "order": []
+    },
+    "iconSources": {
+      "lastCategory": {
+        "material": ""
+      },
+      "lastEmojiSkinTone": 0,
+      "materialStyleDefault": "rounded",
+      "materialWeightDefault": 300
+    },
+    "inlineCallouts": {
+      "allowContent": true,
+      "enabled": true
+    },
+    "language": "auto",
+    "metadataColors": {
+      "enabled": true
+    },
+    "quickInsertSource": "all",
+    "suggestions": {
+      "callouts": true,
+      "metadata": true,
+      "metadataWords": [],
+      "themeCallouts": true,
+      "themeMetadata": true
+    },
+    "themeCalloutStyles": {
+      "enabled": true
+    },
+    "userImages": [],
+    "welcomeSeen": true
+  },
+  "version": 5,
+  "calloutStudioSync": {
+    "version": 2,
+    "stamps": {
+      "[\"settings\",\"competitorImportBannerHandled\"]": [
+        1,
+        "a397386f-7c61-47d1-bc79-f101d0913f4c"
+      ],
+      "[\"settings\",\"iconLibraries\"]": [
+        2,
+        "f3823426-6cd9-457a-8f3c-b0c9c1555b2c"
+      ],
+      "[\"settings\",\"iconLibraries\",\"order\"]": [
+        2,
+        "f3823426-6cd9-457a-8f3c-b0c9c1555b2c"
+      ],
+      "[\"settings\",\"iconLibraries\",\"hidden\"]": [
+        2,
+        "f3823426-6cd9-457a-8f3c-b0c9c1555b2c"
+      ],
+      "[\"settings\",\"metadataColors\"]": [
+        3,
+        "86f18f6f-b278-4081-8c98-f2d1d1407247"
+      ],
+      "[\"settings\",\"metadataColors\",\"enabled\"]": [
+        3,
+        "86f18f6f-b278-4081-8c98-f2d1d1407247"
+      ],
+      "[\"settings\",\"themeCalloutStyles\"]": [
+        3,
+        "86f18f6f-b278-4081-8c98-f2d1d1407247"
+      ],
+      "[\"settings\",\"themeCalloutStyles\",\"enabled\"]": [
+        3,
+        "86f18f6f-b278-4081-8c98-f2d1d1407247"
+      ],
+      "[\"settings\",\"suggestions\"]": [
+        4,
+        "9bebeac3-4525-46b0-9332-850cad4e55ab"
+      ],
+      "[\"settings\",\"suggestions\",\"callouts\"]": [
+        4,
+        "9bebeac3-4525-46b0-9332-850cad4e55ab"
+      ],
+      "[\"settings\",\"suggestions\",\"themeCallouts\"]": [
+        4,
+        "9bebeac3-4525-46b0-9332-850cad4e55ab"
+      ],
+      "[\"settings\",\"suggestions\",\"metadata\"]": [
+        4,
+        "9bebeac3-4525-46b0-9332-850cad4e55ab"
+      ],
+      "[\"settings\",\"suggestions\",\"themeMetadata\"]": [
+        4,
+        "9bebeac3-4525-46b0-9332-850cad4e55ab"
+      ],
+      "[\"settings\",\"suggestions\",\"metadataWords\"]": [
+        4,
+        "9bebeac3-4525-46b0-9332-850cad4e55ab"
+      ]
+    },
+    "fingerprint": "1c5c2969b3225dce"
+  }
+}

@@ -1,0 +1,122 @@
+<svg width="100%" viewBox="0 0 680 425" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>תרשים מצבים: init, loop, done</title>
+<desc>מכונת מצבים עם שלושה מצבים. init עם פלט 1010, loop עם לולאה עצמית 0101 בתנאי i&lt;=n, ומעבר ל-done עם פלט 0000 בתנאי i&gt;n.</desc>
+
+<defs>
+  <!-- Arrow marker for dark lines -->
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M2 1L8 5L2 9" fill="none" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+  <!-- Mask to create text gaps in the self-loop arrow -->
+  <mask id="loop-text-mask" maskUnits="userSpaceOnUse">
+    <rect x="0" y="0" width="680" height="425" fill="white"/>
+    <!-- gap for "0101" -->
+    <rect x="330" y="70" width="52" height="22" fill="black" rx="2"/>
+    <!-- gap for "i<=n" -->
+    <rect x="333" y="92" width="46" height="18" fill="black" rx="2"/>
+  </mask>
+  <!-- Mask for loop->done arrow label -->
+  <mask id="done-arrow-mask" maskUnits="userSpaceOnUse">
+    <rect x="0" y="0" width="680" height="425" fill="white"/>
+    <!-- gap for "0000" -->
+    <rect x="432" y="182" width="48" height="20" fill="black" rx="2"/>
+    <!-- gap for "i>n" -->
+    <rect x="440" y="202" width="32" height="18" fill="black" rx="2"/>
+  </mask>
+</defs>
+
+<!-- ═══════════════════════════════════════════
+     INITIAL DOT + ARROW → init
+═══════════════════════════════════════════ -->
+<circle cx="58" cy="210" r="6" fill="#333"/>
+<line x1="64" y1="210" x2="100" y2="210"
+      stroke="#333" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+<!-- ═══════════════════════════════════════════
+     init STATE
+═══════════════════════════════════════════ -->
+<circle cx="155" cy="210" r="52" fill="#e8e8e8" stroke="#444" stroke-width="1.8"/>
+<text x="155" y="202" text-anchor="middle" dominant-baseline="central"
+      font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#222">init</text>
+<text x="155" y="222" text-anchor="middle" dominant-baseline="central"
+      font-family="ui-monospace, monospace" font-size="14" letter-spacing="1">
+  <tspan fill="#D85A30">1</tspan><tspan fill="#639922">0</tspan><tspan fill="#BA7517">1</tspan><tspan fill="#378ADD">0</tspan>
+</text>
+
+<!-- Arrow init → loop -->
+<line x1="207" y1="210" x2="301" y2="210"
+      stroke="#333" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+<!-- ═══════════════════════════════════════════
+     loop STATE
+═══════════════════════════════════════════ -->
+<circle cx="355" cy="210" r="52" fill="#e8e8e8" stroke="#444" stroke-width="1.8"/>
+<text x="355" y="210" text-anchor="middle" dominant-baseline="central"
+      font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#222">loop</text>
+
+<!-- Self-loop arrow on loop (with text gap mask) -->
+<path d="M 329,165 C 285,78 425,78 381,165"
+      fill="none" stroke="#333" stroke-width="1.8"
+      marker-end="url(#arrow)"
+      mask="url(#loop-text-mask)"/>
+
+<!-- Self-loop labels -->
+<text x="355" y="83" text-anchor="middle"
+      font-family="ui-monospace, monospace" font-size="13" letter-spacing="1">
+  <tspan fill="#D85A30">0</tspan><tspan fill="#639922">1</tspan><tspan fill="#BA7517">0</tspan><tspan fill="#378ADD">1</tspan>
+</text>
+<text x="355" y="102" text-anchor="middle"
+      font-family="system-ui, sans-serif" font-size="11" fill="#555">i&lt;=n</text>
+
+<!-- Arrow loop → done (with text gap mask) -->
+<line x1="407" y1="210" x2="501" y2="210"
+      stroke="#333" stroke-width="1.8" marker-end="url(#arrow)"
+      mask="url(#done-arrow-mask)"/>
+
+<!-- loop→done labels: colored bits + condition i>n -->
+<text x="454" y="193" text-anchor="middle"
+      font-family="ui-monospace, monospace" font-size="13" letter-spacing="1">
+  <tspan fill="#D85A30">0</tspan><tspan fill="#639922">0</tspan><tspan fill="#BA7517">0</tspan><tspan fill="#378ADD">0</tspan>
+</text>
+<text x="454" y="212" text-anchor="middle"
+      font-family="system-ui, sans-serif" font-size="11" fill="#555">i&gt;n</text>
+
+<!-- ═══════════════════════════════════════════
+     done STATE (double circle = final state)
+═══════════════════════════════════════════ -->
+<circle cx="555" cy="210" r="52" fill="#e8e8e8" stroke="#444" stroke-width="1.8"/>
+<circle cx="555" cy="210" r="44" fill="none" stroke="#444" stroke-width="1"/>
+<text x="555" y="202" text-anchor="middle" dominant-baseline="central"
+      font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#222">done</text>
+<text x="555" y="222" text-anchor="middle" dominant-baseline="central"
+      font-family="ui-monospace, monospace" font-size="14" letter-spacing="1">
+  <tspan fill="#D85A30">0</tspan><tspan fill="#639922">0</tspan><tspan fill="#BA7517">0</tspan><tspan fill="#378ADD">0</tspan>
+</text>
+
+<!-- ═══════════════════════════════════════════
+     LEGEND
+═══════════════════════════════════════════ -->
+<rect x="80" y="305" width="520" height="88" rx="8"
+      fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+<text x="105" y="328" text-anchor="start"
+      font-family="system-ui, sans-serif" font-size="11" fill="#777">מקרא</text>
+<text x="105" y="362" text-anchor="start"
+      font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#333">name /</text>
+
+<rect x="198" y="350" width="13" height="13" rx="3" fill="#D85A30"/>
+<text x="217" y="362" text-anchor="start" font-size="12"
+      font-family="system-ui, sans-serif" font-weight="500" fill="#D85A30">iClear</text>
+
+<rect x="292" y="350" width="13" height="13" rx="3" fill="#639922"/>
+<text x="311" y="362" text-anchor="start" font-size="12"
+      font-family="system-ui, sans-serif" font-weight="500" fill="#639922">iInc</text>
+
+<rect x="366" y="350" width="13" height="13" rx="3" fill="#BA7517"/>
+<text x="385" y="362" text-anchor="start" font-size="12"
+      font-family="system-ui, sans-serif" font-weight="500" fill="#BA7517">sumClear</text>
+
+<rect x="480" y="350" width="13" height="13" rx="3" fill="#378ADD"/>
+<text x="499" y="362" text-anchor="start" font-size="12"
+      font-family="system-ui, sans-serif" font-weight="500" fill="#378ADD">sumAdd</text>
+
+</svg>

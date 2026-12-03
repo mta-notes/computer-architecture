@@ -1,0 +1,365 @@
+/* =================================================================
+   Obsidian Formatting Snippet — updated for Obsidian 1.13
+
+   Replaces the previous obsidian-formatting.css snippet.
+   PDF margins: 25.4 mm (1 inch) on every side.
+   Block-math spacing: 1.4em above and 1.4em below.
+   ================================================================= */
+
+:root {
+  --niv-math-block-spacing: 1.4em;
+}
+
+
+/* -----------------------------------------------------------------
+   1. RTL — base direction for note content only
+   ----------------------------------------------------------------- */
+
+.markdown-source-view.mod-cm6 .cm-content,
+.markdown-reading-view .markdown-rendered,
+.markdown-preview-view.markdown-rendered,
+.markdown-preview-view .markdown-rendered {
+  direction: rtl !important;
+  text-align: right !important;
+}
+
+.markdown-rendered :is(p, li, h1, h2, h3, h4, h5, h6) {
+  direction: rtl !important;
+  text-align: right !important;
+}
+
+/* Normal lines in Live Preview stay RTL even with inline code. */
+.markdown-source-view.mod-cm6
+  .cm-line:not(.HyperMD-codeblock):not(.HyperMD-codeblock-begin):not(.HyperMD-codeblock-end) {
+  direction: rtl !important;
+  text-align: right !important;
+}
+
+
+/* -----------------------------------------------------------------
+   2. Code — force LTR for blocks and inline snippets
+   ----------------------------------------------------------------- */
+
+/* Block code — Reading View and native PDF export. */
+.markdown-rendered pre {
+  direction: ltr !important;
+  text-align: left !important;
+  display: block !important;
+  width: 100% !important;
+  margin-inline: 0 !important;
+  box-sizing: border-box;
+  unicode-bidi: isolate;
+}
+
+.markdown-rendered pre code {
+  direction: ltr !important;
+  text-align: left !important;
+  display: block !important;
+  width: 100% !important;
+  padding: 0 !important;
+  box-sizing: border-box;
+  unicode-bidi: isolate;
+}
+
+/* Block code — Live Preview (CodeMirror 6 / Obsidian 1.13). */
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock,
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock-begin,
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock-end,
+.markdown-source-view.mod-cm6 .cm-formatting-code-block {
+  direction: ltr !important;
+  text-align: left !important;
+  unicode-bidi: isolate !important;
+}
+
+/* Inline code `like this`. */
+.markdown-source-view.mod-cm6 .cm-inline-code,
+.markdown-rendered :not(pre) > code {
+  direction: ltr !important;
+  text-align: left !important;
+  display: inline-block !important;
+  width: auto !important;
+  unicode-bidi: isolate;
+  padding: 0 4px !important;
+}
+
+
+/* -----------------------------------------------------------------
+   3. Math / MathJax / KaTeX
+
+   Display math ($$...$$) gets exactly the same block margin above
+   and below. Nested renderer elements are reset so the spacing is
+   applied only once.
+   ----------------------------------------------------------------- */
+
+.markdown-rendered :is(.math, .katex, .katex-display, mjx-container),
+.markdown-source-view.mod-cm6 :is(.math, .katex, .katex-display, mjx-container) {
+  direction: ltr !important;
+  unicode-bidi: isolate;
+}
+
+.markdown-rendered :is(.math.math-block, .katex-display, mjx-container[display="true"]),
+.markdown-source-view.mod-cm6
+  :is(.math.math-block, .katex-display, mjx-container[display="true"]) {
+  margin-block-start: var(--niv-math-block-spacing) !important;
+  margin-block-end: var(--niv-math-block-spacing) !important;
+  margin-inline: 0 !important;
+  padding-block: 0 !important;
+}
+
+/* Avoid double margins when MathJax/KaTeX sits inside .math-block. */
+.markdown-rendered .math.math-block
+  :is(.katex-display, mjx-container[display="true"]),
+.markdown-source-view.mod-cm6 .math.math-block
+  :is(.katex-display, mjx-container[display="true"]) {
+  margin-block: 0 !important;
+}
+
+/* Some renderers wrap display math in a paragraph: space the wrapper once. */
+.markdown-rendered p:has(> :is(.math.math-block, .katex-display, mjx-container[display="true"])) {
+  margin-block-start: var(--niv-math-block-spacing) !important;
+  margin-block-end: var(--niv-math-block-spacing) !important;
+  padding-block: 0 !important;
+}
+
+.markdown-rendered
+  p:has(> :is(.math.math-block, .katex-display, mjx-container[display="true"]))
+  > :is(.math.math-block, .katex-display, mjx-container[display="true"]) {
+  margin-block: 0 !important;
+}
+
+/* Wide equations can scroll horizontally on screen without widening the note. */
+@media screen {
+  .markdown-rendered :is(.math.math-block, .katex-display),
+  .markdown-source-view.mod-cm6 :is(.math.math-block, .katex-display) {
+    max-width: 100% !important;
+    overflow-x: auto;
+  }
+}
+
+
+/* -----------------------------------------------------------------
+   4. Typography — headings, paragraphs, lists, emphasis
+   ----------------------------------------------------------------- */
+
+.markdown-rendered h1 {
+  text-align: center !important;
+}
+
+.markdown-rendered h2 {
+  margin-top: 1.5em;
+}
+
+/* Space between paragraphs. */
+.markdown-rendered p {
+  margin-bottom: 1.4em;
+}
+
+.markdown-source-view.mod-cm6 .cm-line {
+  padding-bottom: 6px;
+}
+
+/* The editor line padding must not make the bottom math gap larger. */
+.markdown-source-view.mod-cm6 .cm-line:has(.math.math-block) {
+  padding-bottom: 0;
+}
+
+/* Space between items in numbered lists. */
+.markdown-rendered ol li + li {
+  margin-top: 0.6em;
+}
+
+/* Bold uses medium weight instead of heavy. */
+.markdown-rendered strong,
+.markdown-source-view.mod-cm6 .cm-strong {
+  font-weight: 500;
+}
+
+
+/* -----------------------------------------------------------------
+   5. Images and SVG — full width, centered
+   ----------------------------------------------------------------- */
+
+.markdown-rendered img[src$=".svg" i],
+.markdown-source-view.mod-cm6 img[src$=".svg" i] {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  display: block;
+  margin-inline: auto;
+}
+
+
+/* -----------------------------------------------------------------
+   6. Title slide — centered cover-page component
+
+   Usage:
+   <div class="title-slide">
+     <p class="subtitle">Part 1</p>
+     <p class="title">Topic Name</p>
+   </div>
+   ----------------------------------------------------------------- */
+
+.markdown-rendered .title-slide,
+.markdown-source-view.mod-cm6 .title-slide {
+  display: flex;
+  flex-direction: column;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 85vh;
+}
+
+.markdown-rendered .title-slide .subtitle,
+.markdown-source-view.mod-cm6 .title-slide .subtitle {
+  font-size: 2.5em;
+  font-weight: normal;
+  color: var(--text-muted);
+  margin: 0;
+  text-align: center !important;
+}
+
+.markdown-rendered .title-slide .title,
+.markdown-source-view.mod-cm6 .title-slide .title {
+  font-size: 4.5em;
+  font-weight: bold;
+  color: var(--text-normal);
+  margin: 0.2em 0 0;
+  text-align: center !important;
+}
+
+
+/* =================================================================
+   7. Print / native PDF export — Obsidian 1.13
+   ================================================================= */
+
+@media print {
+
+  /* One inch on every side, like the Word default. */
+  @page {
+    margin: 25.4mm !important;
+  }
+
+  /*
+     Obsidian 1.13 exports through a hidden .print window. Its normal
+     preview padding must not be added on top of the physical @page margin.
+  */
+  body > .print {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+
+  body > .print > .markdown-preview-view.markdown-rendered {
+    --file-margins: 0px;
+    --file-margins-x: 0px;
+    --file-margins-y: 0px;
+
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    overflow: visible !important;
+    scrollbar-gutter: auto !important;
+    box-sizing: border-box;
+  }
+
+  /* Do not retain the Reading View readable-line-width inside the PDF. */
+  body > .print > .markdown-preview-view.markdown-rendered .markdown-preview-sizer {
+    width: 100% !important;
+    max-width: none !important;
+    margin-inline: 0 !important;
+    padding-inline: 0 !important;
+  }
+
+  /* H1 always starts a new page and stays intact. */
+  body > .print > .markdown-preview-view.markdown-rendered :is(h1, .el-h1) {
+    page-break-before: always !important;
+    break-before: page !important;
+    page-break-after: avoid !important;
+    break-after: avoid-page !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid-page !important;
+  }
+
+  /* Keep the other headings intact and attached to following content. */
+  body > .print > .markdown-preview-view.markdown-rendered
+    :is(h2, h3, h4, h5, h6, .el-h2, .el-h3, .el-h4, .el-h5, .el-h6) {
+    page-break-after: avoid !important;
+    break-after: avoid-page !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid-page !important;
+  }
+
+  /* Support both plain HTML siblings and Obsidian 1.13 .el-* wrappers. */
+  body > .print > .markdown-preview-view.markdown-rendered h2 + *,
+  body > .print > .markdown-preview-view.markdown-rendered .el-h2 + * {
+    page-break-before: avoid !important;
+    break-before: avoid-page !important;
+  }
+
+  /* Keep the first paragraph after H2 with the paragraph after it. */
+  body > .print > .markdown-preview-view.markdown-rendered h2 + p,
+  body > .print > .markdown-preview-view.markdown-rendered .el-h2 + .el-p {
+    page-break-after: avoid !important;
+    break-after: avoid-page !important;
+  }
+
+  /* Prevent single stray lines at the top or bottom of a page. */
+  body > .print > .markdown-preview-view.markdown-rendered :is(p, li) {
+    orphans: 3 !important;
+    widows: 3 !important;
+  }
+
+  /* SVG — full text-column width. */
+  body > .print > .markdown-preview-view.markdown-rendered img[src$=".svg" i] {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    display: block;
+    margin-inline: auto;
+  }
+
+  /*
+     Display math fits the text column symmetrically. The old negative
+     left margin was removed because it widened only one side in RTL.
+     Vertical margins remain the balanced value defined above.
+  */
+  body > .print > .markdown-preview-view.markdown-rendered
+    :is(.math.math-block, .katex-display, mjx-container[display="true"]) {
+    direction: ltr !important;
+    margin-inline: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: visible !important;
+    text-align: center !important;
+    box-sizing: border-box;
+    page-break-inside: avoid !important;
+    break-inside: avoid-page !important;
+    padding-inline: 0 !important;
+  }
+
+  /* Remove genuinely empty Markdown paragraphs and their wrappers. */
+  body > .print > .markdown-preview-view.markdown-rendered p:empty,
+  body > .print > .markdown-preview-view.markdown-rendered .el-p:has(> p:empty) {
+    display: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    height: 0 !important;
+    line-height: 0 !important;
+  }
+
+  /* Keep the cover component together. */
+  body > .print > .markdown-preview-view.markdown-rendered .title-slide {
+    page-break-inside: avoid !important;
+    break-inside: avoid-page !important;
+  }
+
+  /* Manual page break: <div class="page-break"></div> */
+  body > .print > .markdown-preview-view.markdown-rendered .page-break {
+    page-break-before: always !important;
+    break-before: page !important;
+    height: 0;
+    display: block;
+  }
+}
