@@ -14,12 +14,7 @@ const site = await createSite({
   color: "#b45309",
 
   hero: {
-    eyebrow: "סיכום הקורס, סמסטר א' 2026",
-    title: "מבנה המחשב,",
-    titleAccent: "מהשער ועד המטמון.",
     lead: "מאלגברה בוליאנית ושערים לוגיים, דרך ורילוג ואסמבלי, ועד המעבד והמטמון. כל הסיכום, מחולק לנושאים ולעמודים קצרים.",
-    primary: { text: "להתחיל לקרוא" },
-    secondary: { text: "הקוד ב-GitHub", href: `https://github.com/${repository}`, icon: "github" },
   },
 })
 
